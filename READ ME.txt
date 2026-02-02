@@ -1,0 +1,33 @@
+INSTRUCTION :
+
+Faire le make.bat dans bin (un nouvel onglet de l'explorateur de fichiers s'ouvre)
+
+Pour ouvrir le projet en 2D : - Ouvrir le LightEngin.sln
+
+Pour ouvrir le projet en 3D : - Se rendre dans ../ide
+			      - Ouvrir GCSimpleRender.sln
+
+PS: Le projet 3D n'a pas pu être achevé. Il ne fait que charger et afficher une grid.
+
+TOUCHES :
+
+F1 : Première Grid (Petite)
+F2 : Deuxième Grid (Moyenne / Par défaut)
+F3 : Troisième Grid (Grande)
+
+Bouton Souris Gauche : Sélectionner un agent
+Bouton Souris Droit : Faire aller un agent sur la case qui se trouve sous la souris
+
+Y : Ajouter un agent sous la case qui se trouve sous la souris
+
+P : Activer/Désactiver le patrol mode de l'agent (Condition : Se dernier doit être en cours de déplacement)
+
+V : Activer/Désactiver le PreviewMode qui permet de voir le path sans déplacer l'agent
+    Désactiver en cliquant à nouveau sur V
+    Chaque agent est indépendant donc il faut cliquer sur V après avoir sélectionné un agent
+
+W : Permet d'ajouter/retirer un waypoint (Condition : l'agent doit être en mouvement avant de lui mettre des waypoints)
+
+E : Permet d'ajouter/retirer un obstacle sur la case qui se trouve sous la souris
+
+A : Permet d'ajouter un niveau de hauter (Possible de stack jusqu'à 3 niveaux de hauteur)
